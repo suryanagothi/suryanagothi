@@ -19,7 +19,7 @@
 - 🌱 Currently learning **Agentic AI, Multi-Agent Systems & Full-Stack Deployment**
 - 💬 Ask me about **Python • Java • C • React • TypeScript • Supabase • Gemini API**
 - 👨‍💻 Portfolio: *Add your Netlify/Vercel link here*
-- 📄 Resume: *Add your Google Drive link here*
+- 📄 Resume: https://drive.google.com/file/d/1nJbhk5J_3D3UMdVzBLhAVPM3reth9cZN/view?usp=sharing
 - 📫 Reach me at: *your-email@gmail.com*
 - ⚡ Fun Fact: *I enjoy turning hackathon ideas into working prototypes and making AI short films.*
 
